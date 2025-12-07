@@ -26,3 +26,28 @@ git checkout new_branch
 затем делаем следующее:
 git add report.txt
 git commit -m "Добавлено описание шагов в новой ветке"
+
+Шаг 7: Регистрация на GitHub и загрузка репозитория
+Заходим на github.com и регистрируемся (или входим в существующий аккаунт).
+
+Создаём новый репозиторий с именем homework IIT.
+
+После создания пишем команды, которые нам выводит Github:
+ git remote add origin https://github.com/NastStar/homework-IIT.git
+ git branch -M master
+git push -u origin master
+
+Шаг 8: Разместить на GitHub  созданный статический сайт
+ копируем файлы сайта (HTML) в папку my_project
+заливаем всё на github и для этого в git bash прописываем команды:
+git add .
+git commit -m "Добавлен статический сайт"
+git push
+
+Шаг 9: Завершение отчёта
+в файле report.txt добавляем в конец файла описание всех выполненных пунктов
+
+потом прописываем:
+git add report.txt
+git commit -m "Завершение отчета"
+git push
